@@ -1,0 +1,28 @@
+﻿{
+    "product":  "KaiConnect Caller ID Diagnostic",
+    "version":  "0.0.12-caller-id-discovery.1",
+    "runtime":  "win-x64",
+    "generatedAtUtc":  "2026-07-12T13:16:32.3420129Z",
+    "zip":  {
+                "fileName":  "KaiConnect-CallerId-Diagnostic-0.0.12-caller-id-discovery.1-win-x64.zip",
+                "sizeBytes":  37556715,
+                "sha256":  "24786deabc9ea524107fe1d8390be727a4faf015fbbb4e35f64176cc1897f9fa"
+            },
+    "serviceExecutable":  {
+                              "fileName":  "KaiConnect.Service.exe",
+                              "fileVersion":  "0.0.12.0",
+                              "sha256":  "60db60a583bfdb145a37fbcb1be5ce3530865a4c97e53793a4e15a4385d85ad6"
+                          },
+    "readme":  {
+                   "fileName":  "README.md",
+                   "sizeBytes":  4469,
+                   "sha256":  "5456e8a0854f6393421821ecfcf062125a8cff13af27675599a570ccbe001acb"
+               },
+    "verification":  {
+                         "bundleContentsValidated":  true,
+                         "archiveContentsValidated":  true,
+                         "readOnlyListSmokePassed":  true,
+                         "safeListLauncherIncluded":  true,
+                         "probeExecuted":  false
+                     }
+}
